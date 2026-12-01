@@ -13,7 +13,7 @@
 <p align="left">
   ![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/YOUR_USERNAME.png)
 
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/muhammad-haris-6a2110264/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/muhammad-haris-6a2110264/" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/muhammad-haris-6a2110264/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/muhammad-haris-6a2110264/" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/https://stackoverflow.com/users/edit/25173504" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="https://stackoverflow.com/users/edit/25173504" height="30" width="40" /></a>
 <a href="https://fb.com/ronaldo1000008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ronaldo1000008" height="30" width="40" /></a>
 <a href="https://instagram.com/ronaldo1000008" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ronaldo1000008" height="30" width="40" /></a>
